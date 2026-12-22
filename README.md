@@ -19,7 +19,7 @@ an ordinary invariant. No engine-internal liveness support is used.
 
 ```
 Python generator ──> .smv ──┬─> nuXmv  (BDD, BMC, LTL+JUSTICE)
-                            └─> nuXmv write_vmt_model ──> .vmt ──> Pono (ind | ic3ia | interp)
+                            └─> nuXmv write_vmt_model ──> .vmt ──> Pono (ind | ic3ia )
 ```
 
 One SMV file and one VMT file are produced per property, because a VMT file
