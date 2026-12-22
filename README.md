@@ -9,7 +9,7 @@ for an arbitrary number of threads N ≥ 2 and verifies safety and liveness
 properties with two independent engine families:
 
 1. **nuXmv 2.1.0**: BDD-based full model checking, SAT-based BMC, native LTL with fairness.
-2. **Pono**: SMT-based safety engines (k-induction, IC3-IA, interpolation) on VMT models.
+2. **Pono**: SMT-based safety engines (k-induction, IC3-IA) on VMT models.
 
 Liveness is checked in Pono by a **hand-written liveness-to-safety (L2S)
 transformation** applied to the SMV model, so that every liveness property becomes
